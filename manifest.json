@@ -1,0 +1,9 @@
+{
+  "id": "mindnote",
+  "name": "MindNote",
+  "version": "0.3.3",
+  "minAppVersion": "1.0.0",
+  "description": "MarginNote-style mind map for Obsidian",
+  "author": "cloudpmy",
+  "isDesktopOnly": false
+}
